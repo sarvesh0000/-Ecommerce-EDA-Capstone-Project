@@ -46,6 +46,22 @@ The original dataset contains 2,030,000 records.
 The complete dataset is not uploaded due to its
 large size and potential sharing restrictions.
 
+
+## Data Visualizations
+
+### Category Revenue
+![Category Revenue](visualizations/category_revenue.png)
+
+### Payment Revenue
+![Payment Revenue](visualizations/payment_revenue.png)
+
+### Monthly Revenue
+![Monthly Revenue](visualizations/monthly_revenue.png)
+
+### Yearly Revenue
+![Yearly Revenue](visualizations/yearly_revenue.png)
+
+
 ## Project Outcome
 This project provides useful insights into
 e-commerce operations and business performance.
