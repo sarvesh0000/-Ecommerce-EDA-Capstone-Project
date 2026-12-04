@@ -70,6 +70,15 @@ is provided for reference.
 [View Sample Dataset](data/sample_data.csv)
 
 
+## Project Report
+
+The EDA report contains data cleaning methodology,
+data analysis, visualizations, business insights
+and recommendations.
+
+[Download EDA Report](reports/EDA_Final_Report.docx)
+
+
 ## Project Outcome
 This project provides useful insights into
 e-commerce operations and business performance.
